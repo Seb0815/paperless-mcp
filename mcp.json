@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "paperless": {
+      "type": "http",
+      "url": "${input:paperless-mcp-url}",
+      "headers": {
+        "Authorization": "Bearer ${input:paperless-token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "paperless-mcp-url",
+      "type": "promptString",
+      "description": "Paperless MCP endpoint (including /mcp)"
+    },
+    {
+      "id": "paperless-token",
+      "type": "promptString",
+      "description": "Your personal Paperless API token",
+      "password": true
+    }
+  ]
+}
