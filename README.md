@@ -145,3 +145,7 @@ you explicitly confirm replacement.
    in `search_documents` or chat references. Both `get_document` and
    `ask_documents` scoped to that document must deny access. Keep tokens and
    document contents out of test logs.
+
+## License
+
+Paperless MCP is licensed under the [MIT License](./LICENSE).
